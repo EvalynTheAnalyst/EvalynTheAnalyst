@@ -15,7 +15,7 @@
 
 ## About Me
 
-I build models and dashboards that turn scattered, messy data into decisions people actually act on, most recently I built an end-to-end system that predicts stockout risk for small retailers using SQL, Python, and XGBoost, from raw data through to a live prediction API. My tools of choice are Power BI, SQL, Excel, and Python (Pandas, Scikit-learn), and I use them to answer specific questions, not to produce reports nobody reads. Give me a dataset nobody's had time to make sense of, and I'll hand you back something you can act on the same day.
+I dig into messy datasets and build models that answer specific business questions. Most recently, I ran exploratory analysis on  retail records and built an XGBoost model predicting which locations were likely to run short on stock before it became a problem. My day-to-day tools are Power BI, SQL, Excel, and Python (Pandas, Scikit-learn), and I use them to get to a specific answer, that identify gaps within a business environment. Hand me a spreadsheet full of numbers and I will tell you the story behind the numbers.
 
 ---
 
@@ -36,7 +36,6 @@ I build models and dashboards that turn scattered, messy data into decisions peo
 - **Excel**: PivotTables, Power Query, Automation
 - **Data Tasks**: Cleaning | Visualization | Forecasting | Modeling | Reporting
 - **Business Skills**: Stakeholder Engagement | SLA Monitoring | Insight Delivery
-- **GIS** Analysis
 
 ---
 
@@ -55,6 +54,8 @@ I build models and dashboards that turn scattered, messy data into decisions peo
 
 ## Education
 
+- 🎓 **LUXDEVHQ** – *Data Science and AI*  
+  *(June 2025 – Dec 2025)*  
 - 🎓 **Tech-Up Africa** – *Data Analysis*  
   *(June – Dec 2024)*  
 - 🎓 **Jomo Kenyatta University of Agriculture & Technology** – *BSc in Industrial Mathematics*
@@ -64,8 +65,9 @@ I build models and dashboards that turn scattered, messy data into decisions peo
 ##  Let’s Connect!
 
 Are you looking for someone who can:
-- Build **dashboards** that tell real stories?
+-  Build **dashboards** that tell real stories?
 -  Find **patterns** that boost performance?
+-  Train models and  deploy
 -  Collaborate on **data projects** that matter?
 
  Let’s connect and talk data!
