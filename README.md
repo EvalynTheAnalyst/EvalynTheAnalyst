@@ -21,7 +21,7 @@
 
 ## 👩🏽‍💻 About Me
 
-I'm a **Data Scientist and Data Analyst** with a background in **Industrial Mathematics, Statistical Computation, and Industrial Analysis**.
+I'm a **Data Scientist and Data Analyst** with a background in **Statistical Computation, and Market Analysis**.
 
 I work at the intersection of **data analysis, machine learning, and business decision-making**. I enjoy taking messy or complex datasets, finding the patterns within them, and turning those patterns into insights, predictions, and practical recommendations.
 
