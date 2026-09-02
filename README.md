@@ -45,7 +45,7 @@ I dig into messy datasets and build models that answer specific business questio
  **Tools**: Power BI, Excel  
 **Goal**: Track stock movement, optimize supplier performance  
 **Outcome**:
-- Identified a -2.38% sales decline
+- Identified a 2.38% sales decline
 - Flagged inventory turnover issues
 - Guided reordering and marketing strategies  
 🔗 [View Project](#)
