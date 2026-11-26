@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Evalyn Njagi</h1>
 
 <p align="center">
-  <strong>Data Scientist | Data Analyst | Machine Learning & Business Analytics</strong>
+  <strong> Data Analyst | Machine Learning & Business Analytics</strong>
 </p>
 
 <p align="center">
